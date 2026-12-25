@@ -21,11 +21,6 @@ Shell interactiv *userland* scris in C pentru gestionarea fisierelor din Dropbox
 | `shell.h` | Constante si prototipurile functiilor publice |
 | `Makefile` | Automatizarea compilarii (`make` / `make clean`) |
 
-## Cerinte preliminare
-
-* Sistem de operare Linux, `gcc` si `make`
-* [`dbxcli`](https://github.com/dropbox/dbxcli) instalat in `PATH` si autentificat pe un cont Dropbox
-
 ## Compilare si rulare
 
 ```bash
